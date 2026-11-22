@@ -55,6 +55,5 @@ employees.stream()
         .sorted(Comparator.comparingDouble(emp->-1* emp.getSalary()))  //When we  reverse the order we need to multiply with the minus 1
         .limit(2)
         .forEach(System.out::println);
-
     }
 }
