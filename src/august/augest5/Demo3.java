@@ -22,5 +22,5 @@ public class Demo3 {
 
 
         //Checked exception is checked by the Compiler and gives the warning to this is the Series exception
-    // All the exception is found and handel by the Runtime
+    // All the exception is found and handle by the Runtime
  // But some series exception are found by the compiler and give the warning
