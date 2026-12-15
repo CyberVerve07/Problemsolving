@@ -11,9 +11,7 @@ import java.util.stream.Stream;
 public class Demo5 {
     //We have a list of integer and return the  2nd highest element of the list
     public static void main(String[] args) {
-
         List<Integer>list= Arrays.asList(10,20,30,40,50,60,70,80,90,10,20,30,40);
-
          list.stream()
                 .distinct()
                 .sorted(Comparator.reverseOrder())
