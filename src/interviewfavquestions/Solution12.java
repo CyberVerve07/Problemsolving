@@ -20,11 +20,10 @@ public class Solution12 {
                 new Worker4("Ananya", 72000, "Product"),
                 new Worker4("Kabir", 55000, "Platform"),
                 new Worker4("Meera", 95000, "Data"),
-                new Worker4("Siddharth", 64000, "DevOps"),
+                new Worker4("Siddhartha", 64000, "DevOps"),
                 new Worker4("Pooja", 72000, "Security"),
                 new Worker4("Arjun", 38000, "Support"),
-                new Worker4("Kavya", 110000, "Engineering")
-        );
+                new Worker4("Kavya", 110000, "Engineering"));
 
         // TODO: implement sorting logic he
         List<Worker4> sorted = list.stream()
@@ -32,7 +31,7 @@ public class Solution12 {
                         .thenComparing(Worker4::name))
                 .toList();
 
-        
+
         sorted.forEach(System.out::println);
 
     }

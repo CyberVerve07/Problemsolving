@@ -14,5 +14,5 @@ public class CustomerByIdComparator implements Comparator<Customer> {
 // A separate object/class provides a sorting rule for another class.
 
 
- //Comparable class ka Andar  natural / default sorting perform kart hai :
+ //Comparable class ka Anda  natural / default sorting perform kart hai :
  //And Comparator separate obj /class provides a sorting rules for another class:
